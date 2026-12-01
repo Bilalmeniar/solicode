@@ -8,7 +8,7 @@ function calculerSomme(tableau){
 
 function calculerMoyen(tableau){
     let somme = calculerSomme(tableau);
-    return somme / tableau.lentgh;
+    return somme / tableau.length;
 }
 
 function trouverMax(tableau){
@@ -29,3 +29,4 @@ function trouverMax(tableau){
  console.log("=== BILAN DE CLASSE ===");
  console.log("Moyenne : " + moyenne + " / 20");
  console.log("Meilleure note : " + noteMax + " / 20");
+
